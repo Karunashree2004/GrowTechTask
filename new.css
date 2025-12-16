@@ -1,0 +1,3 @@
+li:nth-childe(even){
+    background-color: rgba(0, 0, 255, 0.651) ;
+}
